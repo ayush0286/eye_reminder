@@ -1,0 +1,24 @@
+# Ignore build-related files
+/build/
+dist/
+*.exe
+*.app
+*.dmg
+*.pyo
+*.pyd
+*.pyc
+__pycache__
+
+# IDEs or Editor specific files
+.vscode/
+../.idea/
+*.iml
+
+# Python-related
+*.log
+*.swp
+*.bak
+*.tmp
+
+# Ignore virtual environment folder
+venv/
